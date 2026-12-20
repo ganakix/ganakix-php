@@ -34,6 +34,14 @@ query parameters as arguments. Every method takes `$requestId` last. The
 constructor takes `$baseUrl`, a `$transport` callable (for tests or another
 HTTP library) and `$timeout` in seconds.
 
+## Live smoke test
+
+One live `/birth-chart` call with a made-up chart, to check a key and a server. It needs `GANAKIX_API_KEY`; `GANAKIX_BASE_URL` is optional (the default is `https://api.ganakix.com/v1`). It prints the request id and exits 0 on success, 1 on an error reply, 2 without a key. It never prints the key.
+
+```sh
+GANAKIX_API_KEY=... php smoke/smoke.php
+```
+
 ## Develop
 
 ```sh

@@ -5,6 +5,15 @@ with the curl and json extensions; nothing else.
 
 > Preview release, version 0.1.0.
 
+## Install
+
+From GitHub, until the package is on Packagist:
+
+```sh
+composer config repositories.ganakix vcs https://github.com/ganakix/ganakix-php
+composer require ganakix/ganakix:dev-main
+```
+
 ## Quickstart
 
 ```php

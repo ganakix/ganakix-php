@@ -7,7 +7,13 @@ with the curl and json extensions; nothing else.
 
 ## Install
 
-From GitHub, until the package is on Packagist:
+From Packagist ([ganakix/ganakix](https://packagist.org/packages/ganakix/ganakix)):
+
+```sh
+composer require ganakix/ganakix
+```
+
+Or from GitHub:
 
 ```sh
 composer config repositories.ganakix vcs https://github.com/ganakix/ganakix-php
